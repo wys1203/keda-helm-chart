@@ -1,0 +1,68 @@
+{
+  "resolved_started_at": "2026-12-08T12:33:26.173879+08:00",
+  "resolved_ended_at": "2026-12-08T12:33:26.995569+08:00",
+  "timezone": "Asia/Taipei",
+  "tool": "crane 0.22.1",
+  "chart_packages": {
+    "keda-2.21.1.tgz": "sha256:76b45621e48e18c9872cdc0c46295e4cbac1236fd379d06bca38ef91d8fb883e"
+  },
+  "images": [
+    {
+      "chart": "2.21.1 / appVersion 2.21.1",
+      "component": "KEDA operator",
+      "image": "ghcr.io/kedacore/keda",
+      "tag": "2.21.1",
+      "index_digest": "sha256:d09d92c0a310e3057a3c54df387b99abf2bf31352218dbe1adcb00e807886488",
+      "amd64_digest": "sha256:3cf67fd9662888224a2b60e1d6629eb4dc11821aa621a920132aa664d595a8f4",
+      "arm64_digest": "sha256:f150841ec35dbb73ad3f8d660fa57f19ae52286f6f68492b121d353be28fbd4b",
+      "default_or_optional": "default",
+      "enablement": "Always deployed (no toggle). `image.keda.*`; tag defaults to appVersion 2.21.1",
+      "resolve_error": null,
+      "ghcr_reference": "ghcr.io/kedacore/keda:2.21.1",
+      "ghcr_digest_match": "native_ghcr (resolved directly on ghcr.io)",
+      "ghcr_package_url": "https://github.com/kedacore/keda/pkgs/container/keda",
+      "ghcr_tag_url": "https://github.com/kedacore/keda/pkgs/container/keda?tag=2.21.1",
+      "registry_page_url": "",
+      "hook_or_test_only": false,
+      "ghcr_note": "image is published on ghcr.io; digests resolved from ghcr.io"
+    },
+    {
+      "chart": "2.21.1 / appVersion 2.21.1",
+      "component": "Metrics API server",
+      "image": "ghcr.io/kedacore/keda-metrics-apiserver",
+      "tag": "2.21.1",
+      "index_digest": "sha256:747e376b3e80dc4f72bf4f7043f47cc4cdb56f34b1aed9531789f474996e1c84",
+      "amd64_digest": "sha256:24df19f4bf5e8368c79dddf74011971ef9fd566180cdbe93f92ed628584146f2",
+      "arm64_digest": "sha256:3171d3ea6b940cead418ae9da4a00d378b8f783bb0ac4a2b157e81acfb9d7eb4",
+      "default_or_optional": "default",
+      "enablement": "`metricsServer.enabled=true` by default; set `false` to drop this image. `image.metricsApiServer.*`",
+      "resolve_error": null,
+      "ghcr_reference": "ghcr.io/kedacore/keda-metrics-apiserver:2.21.1",
+      "ghcr_digest_match": "native_ghcr (resolved directly on ghcr.io)",
+      "ghcr_package_url": "https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver",
+      "ghcr_tag_url": "https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver?tag=2.21.1",
+      "registry_page_url": "",
+      "hook_or_test_only": false,
+      "ghcr_note": "image is published on ghcr.io; digests resolved from ghcr.io"
+    },
+    {
+      "chart": "2.21.1 / appVersion 2.21.1",
+      "component": "Admission webhooks",
+      "image": "ghcr.io/kedacore/keda-admission-webhooks",
+      "tag": "2.21.1",
+      "index_digest": "sha256:5f4b0b0f7831b9f53738be85e99449a1747a5effa970305fe602455ab0f4fcd3",
+      "amd64_digest": "sha256:afbaf9407657824b9a9697a59a4647f9c6fabe14951cc265f7419c0ba39168fd",
+      "arm64_digest": "sha256:d70aac9185978a8b2846aee0a8c0324fd559d28e7be6e6a8dbb3e646f605caf5",
+      "default_or_optional": "default",
+      "enablement": "`webhooks.enabled=true` by default; set `false` to drop this image. `image.webhooks.*`",
+      "resolve_error": null,
+      "ghcr_reference": "ghcr.io/kedacore/keda-admission-webhooks:2.21.1",
+      "ghcr_digest_match": "native_ghcr (resolved directly on ghcr.io)",
+      "ghcr_package_url": "https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks",
+      "ghcr_tag_url": "https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks?tag=2.21.1",
+      "registry_page_url": "",
+      "hook_or_test_only": false,
+      "ghcr_note": "image is published on ghcr.io; digests resolved from ghcr.io"
+    }
+  ]
+}
