@@ -4,7 +4,8 @@
   "timezone": "Asia/Taipei",
   "tool": "crane 0.22.1",
   "chart_packages": {
-    "keda-2.21.1.tgz": "sha256:76b45621e48e18c9872cdc0c46295e4cbac1236fd379d06bca38ef91d8fb883e"
+    "keda-2.21.1.tgz": "sha256:76b45621e48e18c9872cdc0c46295e4cbac1236fd379d06bca38ef91d8fb883e",
+    "keda-2.16.1.tgz": "sha256:37712eaf5970cf280c3e18aafff3bb0a54ca2d21840667907fb472ca969cc334"
   },
   "images": [
     {
@@ -60,6 +61,63 @@
       "ghcr_digest_match": "native_ghcr (resolved directly on ghcr.io)",
       "ghcr_package_url": "https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks",
       "ghcr_tag_url": "https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks?tag=2.21.1",
+      "registry_page_url": "",
+      "hook_or_test_only": false,
+      "ghcr_note": "image is published on ghcr.io; digests resolved from ghcr.io"
+    },
+    {
+      "chart": "2.16.1 / appVersion 2.16.1",
+      "component": "KEDA operator",
+      "image": "ghcr.io/kedacore/keda",
+      "tag": "2.16.1",
+      "index_digest": "sha256:652b5296af89e9892aba110cf956476b02c81b2063144aa2e0d4b0e3a2a35c88",
+      "amd64_digest": "sha256:5efae58e3a36e40520fa4ee499e6cacede3b9d452d8ade215b749b6e450f66c6",
+      "arm64_digest": "sha256:6451f1a3ba2107b315e690fce710b5042580c5771c0ec8043d9507117c7e03f2",
+      "default_or_optional": "default",
+      "enablement": "Always deployed (no toggle). `image.keda.*`; tag defaults to appVersion 2.16.1",
+      "resolve_error": null,
+      "ghcr_reference": "ghcr.io/kedacore/keda:2.16.1",
+      "ghcr_digest_match": "native_ghcr (resolved directly on ghcr.io)",
+      "ghcr_package_url": "https://github.com/kedacore/keda/pkgs/container/keda",
+      "ghcr_tag_url": "https://github.com/kedacore/keda/pkgs/container/keda?tag=2.16.1",
+      "registry_page_url": "",
+      "hook_or_test_only": false,
+      "ghcr_note": "image is published on ghcr.io; digests resolved from ghcr.io"
+    },
+    {
+      "chart": "2.16.1 / appVersion 2.16.1",
+      "component": "Metrics API server",
+      "image": "ghcr.io/kedacore/keda-metrics-apiserver",
+      "tag": "2.16.1",
+      "index_digest": "sha256:b1cc9d2746439b41659014b3187a2ca007e78bfe3d35cd44d8f2adb91c53a8d3",
+      "amd64_digest": "sha256:c9e1ac381711a4bc2c7ba76e3081d0ac3196c975f50dc1443e6a0a9e25ae13a1",
+      "arm64_digest": "sha256:19c7c64b6d05a1b85111d36e1e5360a2a9a79606d3a3d10915e111808a0cffd7",
+      "default_or_optional": "default",
+      "enablement": "`metricsServer.enabled=true` by default; set `false` to drop this image. `image.metricsApiServer.*`",
+      "resolve_error": null,
+      "ghcr_reference": "ghcr.io/kedacore/keda-metrics-apiserver:2.16.1",
+      "ghcr_digest_match": "native_ghcr (resolved directly on ghcr.io)",
+      "ghcr_package_url": "https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver",
+      "ghcr_tag_url": "https://github.com/kedacore/keda/pkgs/container/keda-metrics-apiserver?tag=2.16.1",
+      "registry_page_url": "",
+      "hook_or_test_only": false,
+      "ghcr_note": "image is published on ghcr.io; digests resolved from ghcr.io"
+    },
+    {
+      "chart": "2.16.1 / appVersion 2.16.1",
+      "component": "Admission webhooks",
+      "image": "ghcr.io/kedacore/keda-admission-webhooks",
+      "tag": "2.16.1",
+      "index_digest": "sha256:e81306a89e26555f3126db4602939b615afc002dcd4dd95d7be37856aebdfe24",
+      "amd64_digest": "sha256:67bb95446367f98db9daba3ceea02ce4c5285a47a6486c9f0fd09859bdf2e76b",
+      "arm64_digest": "sha256:469d6a1da1d064314fe843f5b72526524d47d53e0f42c934569f51b4b3c77525",
+      "default_or_optional": "default",
+      "enablement": "`webhooks.enabled=true` by default; set `false` to drop this image. `image.webhooks.*`",
+      "resolve_error": null,
+      "ghcr_reference": "ghcr.io/kedacore/keda-admission-webhooks:2.16.1",
+      "ghcr_digest_match": "native_ghcr (resolved directly on ghcr.io)",
+      "ghcr_package_url": "https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks",
+      "ghcr_tag_url": "https://github.com/kedacore/keda/pkgs/container/keda-admission-webhooks?tag=2.16.1",
       "registry_page_url": "",
       "hook_or_test_only": false,
       "ghcr_note": "image is published on ghcr.io; digests resolved from ghcr.io"
